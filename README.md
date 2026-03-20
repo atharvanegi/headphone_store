@@ -1,54 +1,55 @@
 # Noise Headphones Shop
 
-A mobile-first e-commerce UI for a headphone store, built with **React + Vite**. This project is an implementation-focused extension of a Figma design prototype, featuring multiple interactive screens with smooth animations and full cart functionality.
+A mobile-first e-commerce UI for a headphone store, built with **React + Vite**. This project is an implementation-focused extension of a Figma design prototype, featuring 7 interactive screens with smooth animations and full cart functionality.
 
 ## Screens
 
-The app includes 7 screens:
-- **Splash** — Animated landing page with floating tags
-- **Home** — Product grid with category filtering and search
-- **Product Detail** — Full product view with color picker, quantity, tabs, and add-to-cart
-- **Cart** — Item management with quantity controls and order summary
-- **Favourites** — Wishlist page
-- **History** — Browsing history (simulated)
-- **Profile** — User profile with stats and menu
+| Screen | Description |
+|--------|-------------|
+| **Splash** | Animated landing page with pulsing sound waves and floating feature tags |
+| **Home** | Product grid with category filtering (JBL, Sony, Apple) and real-time search |
+| **Product Detail** | Color picker, quantity controls, tabbed view (Description/Specs/Reviews), add-to-cart |
+| **Cart** | Item management with quantity controls, remove items, and order summary |
+| **Favourites** | Wishlist page showing all hearted products |
+| **History** | Browsing history with timestamps |
+| **Profile** | User profile with live cart/wishlist stats and navigation menu |
 
 ## Tech Stack
 
-- **React 18** with functional components and hooks
-- **React Router v6** for client-side routing
-- **Framer Motion** for page transitions and micro-interactions
-- **Lucide React** for icons
-- **Vite** for fast development and builds
-- **CSS3** with custom properties, flexbox, and grid
+- **React 18** — Functional components and hooks
+- **React Router v6** — Client-side routing
+- **Framer Motion** — Page transitions and micro-interactions
+- **Lucide React** — Icon library
+- **Vite** — Build tool
+- **CSS3** — Custom properties, flexbox, grid
 
 ## Key Features
 
-- Fully responsive mobile-first design (390×844 phone frame)
-- Cart state management via React Context + useReducer
-- Animated page transitions and micro-interactions
-- Product filtering by brand category
-- Search functionality
+- Mobile-first design (390×844 phone frame with simulated notch)
+- Global state management with Context API + useReducer
+- Animated page transitions and staggered list animations
+- Product filtering by brand and search query
 - Color selection with visual feedback
-- Quantity controls
-- Favourites/wishlist system
-- Tabbed product detail view (Description, Specs, Reviews)
+- Quantity controls with real-time price calculation
+- Favourites/wishlist system synced across all screens
+- Tabbed product detail view with animated tab switching
 
 ## Getting Started
 
 ### Prerequisites
-- Node.js 18+ and npm
+- Node.js 18+
+- npm
 
 ### Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/noise-headphones-shop.git
-cd noise-headphones-shop
+git clone https://github.com/atharvanegi/headphone_store.git
+cd headphone_store
 npm install
 npm run dev
 ```
 
-Then open [http://localhost:5173](http://localhost:5173) in your browser.
+Open [http://localhost:5173](http://localhost:5173) in your browser.
 
 ### Build for Production
 
@@ -61,14 +62,14 @@ npm run preview
 
 ```
 src/
-├── components/        # Reusable UI components
-│   ├── BottomNav.jsx  # Bottom navigation bar
-│   ├── ProductCard.jsx # Product card for grids
+├── components/          # Reusable UI components
+│   ├── BottomNav.jsx    # Bottom tab navigation
+│   ├── ProductCard.jsx  # Product card for grids
 │   └── *.css
 ├── data/
-│   ├── products.js    # Product data and categories
-│   └── CartContext.jsx # Cart state management
-├── pages/             # Route-level page components
+│   ├── products.js      # Product data and categories
+│   └── CartContext.jsx   # Global cart/favourites state
+├── pages/               # Route-level page components
 │   ├── SplashPage.jsx
 │   ├── HomePage.jsx
 │   ├── ProductPage.jsx
@@ -77,23 +78,11 @@ src/
 │   ├── HistoryPage.jsx
 │   ├── ProfilePage.jsx
 │   └── *.css
-├── App.jsx            # Root component with routes
-├── main.jsx           # Entry point
-└── index.css          # Global styles and CSS variables
+├── App.jsx              # Root component with routes
+├── main.jsx             # Entry point
+└── index.css            # Global styles and CSS variables
 ```
-
-## Design Decisions
-
-- **Phone frame wrapper** constrains the app to a realistic mobile viewport for demo purposes
-- **Warm pink/red color palette** matches the original Figma design
-- **Playfair Display + Outfit** font pairing for elegant headings and clean body text
-- **Framer Motion** used for staggered list animations, page transitions, and interactive feedback
-- **Context API** chosen over Redux for simplicity given the app scope
 
 ## Assignment Context
 
-This project was built as part of **A3.2 (Implementation-focused)** for a User-Centered Design course. It extends a Figma design (A3.1) into a working React front-end prototype.
-
-## License
-
-MIT
+Built as part of **A3.2 (Implementation-focused)** for a User-Centered Design course. Extends a 3-screen Figma design into a working 7-screen React front-end prototype.
